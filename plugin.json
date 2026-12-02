@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Marcus Chen"
+  },
+  "description": "A strict Socratic tutor for genuine mastery, adapted from Jane Street's MIT-licensed skill with readable Markdown knowledge maps.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "用苏格拉底式教学法帮我彻底掌握一个知识点。",
+          "根据我提供的课程资料，诊断我的知识水平并开始教学。",
+          "继续上次的学习，先抽查已经掌握的知识。"
+        ],
+        "developerName": "Marcus Chen",
+        "displayName": "Socratic Tutor · 苏格拉底导师",
+        "longDescription": "通过诊断、逐题追问、知识地图、间隔复测和综合考核掌握知识。基于 Jane Street 的 Socratic Tutor，使用 Markdown 表格代替 ASCII 图。",
+        "shortDescription": "苏格拉底式教学与知识掌握度考核"
+      }
+    }
+  },
+  "license": "MIT",
+  "name": "socratic-tutor-personal",
+  "version": "1.0.0"
+}
